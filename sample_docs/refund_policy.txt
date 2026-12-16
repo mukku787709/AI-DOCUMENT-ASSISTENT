@@ -1,0 +1,6 @@
+Acme Store Refund Policy
+
+Customers may request a full refund within 30 days of purchase. Items must be unused and in the original packaging.
+Digital products can be refunded within 7 days if they have not been downloaded.
+Refunds are paid back to the original payment method within 5 to 7 business days.
+To start a refund, email support@acme.example with your order number.

@@ -1,0 +1,13 @@
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
+streamlit
+python-dotenv
+# LLM provider: install the one you use
+langchain-anthropic
+# langchain-openai
+# langchain-ollama
